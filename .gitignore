@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large / private data (uncomment and adjust paths as needed)
+# data/raw/large_dataset.csv
+
+# Secrets
+.env
