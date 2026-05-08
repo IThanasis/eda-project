@@ -1,0 +1,69 @@
+{
+  "shape": {
+    "raw_rows": 4762,
+    "raw_cols": 18,
+    "clean_rows": 4762,
+    "clean_cols": 18
+  },
+  "price": {
+    "mean": 89.01574438527437,
+    "median": 58.0,
+    "p90": 113.0,
+    "max": 3999.0,
+    "missing_pct": 9.302813943721125,
+    "outlier_upper_iqr": 131.0,
+    "outlier_pct": 5.837883242335153
+  },
+  "room_type_share_pct": {
+    "Entire home/apt": 97.31,
+    "Private room": 2.65,
+    "Shared room": 0.04
+  },
+  "availability": {
+    "mean_days": 229.5159596808064,
+    "median_days": 261.0,
+    "zero_availability_pct": 7.286854262914742
+  },
+  "reviews_per_month": {
+    "mean": 1.4798395090866179,
+    "median": 1.02,
+    "no_reviews_pct": 11.024779504409912
+  },
+  "top_neighbourhoods": [
+    {
+      "neighbourhood": "Thessaloniki",
+      "listings": 4218,
+      "median_price": 57.0
+    },
+    {
+      "neighbourhood": "Kalamaria",
+      "listings": 157,
+      "median_price": 73.0
+    },
+    {
+      "neighbourhood": "Neapolis \u2013 Sykeon",
+      "listings": 133,
+      "median_price": 57.0
+    },
+    {
+      "neighbourhood": "Pilea \u2013 Chortiatis",
+      "listings": 81,
+      "median_price": 70.0
+    },
+    {
+      "neighbourhood": "Ampelokipon \u2013 Menemeni",
+      "listings": 66,
+      "median_price": 43.5
+    },
+    {
+      "neighbourhood": "Pavlou Mela",
+      "listings": 62,
+      "median_price": 51.0
+    },
+    {
+      "neighbourhood": "Kordelio \u2013 Evosmos",
+      "listings": 45,
+      "median_price": 56.0
+    }
+  ]
+}
