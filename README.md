@@ -1,37 +1,38 @@
-# First EDA project
+# Exploratory analysis — Thessaloniki Airbnb listings
 
-Exploratory Data Analysis playground: notebooks, a small dependency set, and room for datasets.
+Small workspace for **exploratory data analysis** on [Inside Airbnb](https://insideairbnb.com/get-the-data/) listings for **Thessaloniki (Central Macedonia, Greece)**. It includes the raw `listings.csv`, a cleaned export, summary stats, reproducible Python scripts, and Jupyter notebooks for profiling and charts.
 
-## Setup
+---
 
-1. Create a virtual environment (recommended):
-  ```powershell
-   python -m venv .venv
-   .\.venv\Scripts\Activate.ps1
-  ```
-2. Install dependencies:
-  ```powershell
-   pip install -r requirements.txt
-  ```
-3. Start Jupyter:
-  ```powershell
-   jupyter lab
-  ```
-   Open `notebooks/01_eda_template.ipynb` and replace the sample steps with your dataset.
-
-## Layout
-
-- `notebooks/` — analysis notebooks (number them so order stays clear).
-- `data/` — put CSVs or other inputs here (avoid committing huge or sensitive files).
-
-## Push to GitHub
-
-Profile: [IThanasis](https://github.com/IThanasis). Create an empty repo named `first-eda-project` (no README on GitHub — this repo already has one), then:
+## Quick setup
 
 ```powershell
-git remote add origin https://github.com/IThanasis/first-eda-project.git
-git branch -M main
+cd first-eda-project
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+jupyter lab
+```
+
+Open `notebooks/03_thessaloniki_eda.ipynb` for the full run (load → clean → stats → plots → insights). Use `notebooks/01_eda_template.ipynb` as a shorter starter for the same dataset.
+
+---
+
+## Repo layout
+
+| Path | Purpose |
+|------|---------|
+| `data/` | Raw CSV, cleaned CSV, descriptive-stats export, insights JSON |
+| `notebooks/` | `01` starter template, `02` cleaning/stats script companion, `03` full EDA notebook |
+| `requirements.txt` | `pandas`, `numpy`, `matplotlib`, `seaborn`, `jupyter` |
+
+---
+
+## GitHub (optional)
+
+```powershell
+git remote add origin https://github.com/<you>/<repo>.git   # or: git remote set-url origin <url>
 git push -u origin main
 ```
 
-If `origin` already exists, use `git remote set-url origin https://github.com/IThanasis/first-eda-project.git` instead.
+Profile: [IThanasis](https://github.com/IThanasis).
