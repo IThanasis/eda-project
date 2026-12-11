@@ -26,13 +26,3 @@ Open `notebooks/03_thessaloniki_eda.ipynb` for the full run (load → clean → 
 | `notebooks/` | `01` starter template, `02` cleaning/stats script companion, `03` full EDA notebook |
 | `requirements.txt` | `pandas`, `numpy`, `matplotlib`, `seaborn`, `jupyter` |
 
----
-
-## GitHub (optional)
-
-```powershell
-git remote add origin https://github.com/<you>/<repo>.git   # or: git remote set-url origin <url>
-git push -u origin main
-```
-
-Profile: [IThanasis](https://github.com/IThanasis).
